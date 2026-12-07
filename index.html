@@ -6,6 +6,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="src/css/style.css">
+    <script src="src/Javascript/carrocel.js" defer></script>
     <title>Street Pulse - Loja Virtual</title>
 </head>
 <body>
@@ -41,8 +42,33 @@
                 <p>A autenticidade das ruas agora no seu guarda-roupa. Frete grátis para todo o Brasil nas compras acima de <strong>R$ 250,00</strong>.</p>
                 <a href="#lancamentos" class="btn-principal">Ver Coleção</a>
             </div>
-            <div class="inicio-imagem">
-                <img src="src/Img/roupa-modelo.jpg" alt="Coleção Streetwear 2026">
+            <div class="inicio-imagem carrossel-container">
+                <div class="carrossel-slides">
+                    <img src="src/Img/roupa_modelo_1.jpg" alt="Coleção Streetwear 2026" class="slide ativo">
+                    <img src="src/Img/modelo_mulher_1.jpg" alt="Look Casual Boho com Jaqueta Jeans" class="slide">
+                    <img src="src/Img/roupa_modelo_2.jpg" alt="Moda Praia e Verão" class="slide">
+                    <img src="src/Img/modelo_mulher_2.jpg" alt="Look Urbano Outono Inverno" class="slide">
+                    <img src="src/Img/roupa_modelo_3.jpg" alt="Alfaiataria Casual" class="slide">
+                    <img src="src/Img/modelo_mulher_3.jpg" alt="Street Style Urbano" class="slide">
+                    <img src="src/Img/roupa_modelo_4.jpg" alt="Look Casual Dia a Dia" class="slide">
+                    <img src="src/Img/modelo_mulher_4.jpg" alt="Coleção Estúdio Boho Chic" class="slide">
+                </div>
+            
+                <!-- Botões de navegação -->
+                <button class="carrossel-btn prev" onclick="mudarSlide(-1)" aria-label="Anterior">&#10094;</button>
+                <button class="carrossel-btn next" onclick="mudarSlide(1)" aria-label="Próximo">&#10095;</button>
+            
+                <!-- Indicadores (bolinhas) -->
+                <div class="carrossel-indicadores">
+                    <span class="dot ativo" onclick="irParaSlide(0)"></span>
+                    <span class="dot" onclick="irParaSlide(1)"></span>
+                    <span class="dot" onclick="irParaSlide(2)"></span>
+                    <span class="dot" onclick="irParaSlide(3)"></span>
+                    <span class="dot" onclick="irParaSlide(4)"></span>
+                    <span class="dot" onclick="irParaSlide(5)"></span>
+                    <span class="dot" onclick="irParaSlide(6)"></span>
+                    <span class="dot" onclick="irParaSlide(7)"></span>
+                </div>
             </div>
         </section>
 
@@ -57,7 +83,7 @@
             <div class="grid-produtos">
                 <article class="card-produto">
                     <div class="img-container">
-                        <span class="tag-produto tag-azul">Novo</span>
+                        <span class="tag-produto tag-azul">1</span>
                         <img src="src/Img/Look Street Pulse com Camisa Xadrez.png" alt="Camiseta oversized preta Street Pulse">
                     </div>
                     <div class="info-produto">
@@ -72,7 +98,7 @@
 
                 <article class="card-produto">
                     <div class="img-container">
-                        <span class="tag-produto tag-verde">Mais Vendido</span>
+                        <span class="tag-produto tag-verde">2</span>
                         <img src="src/Img/Calça cargo bege no cabide.png" alt="Calça cargo bege com bolsos laterais e detalhes pretos">
                     </div>
                     <div class="info-produto">
@@ -87,7 +113,7 @@
 
                 <article class="card-produto">
                     <div class="img-container">
-                        <span class="tag-produto tag-laranja">Heavyweight</span>
+                        <span class="tag-produto tag-laranja">3</span>
                         <img src="src/Img/Tênis de cano alto suspensos em cabide.png" alt="Boné preto Street Pulse com bordado branco">
                     </div>
                     <div class="info-produto">
@@ -102,7 +128,7 @@
 
                 <article class="card-produto">
                     <div class="img-container">
-                        <span class="tag-produto tag-azul">Acessório</span>
+                        <span class="tag-produto tag-azul">4</span>
                         <img src="src/Img/Boné Street Pulse Verde Escuro.png" alt="Tênis de cano alto bege com detalhes em marrom">
                     </div>
                     <div class="info-produto">
@@ -114,6 +140,69 @@
                         </div>
                     </div>
                 </article>
+                
+            </div>
+            <div class="grid-produtos">
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">1</span>
+                        <img src="src/Img/Camisa Azul com Camiseta Branca.png" alt="Camiseta oversized preta Street Pulse">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Camiseta Oversized Pulse</h3>
+                        <p>100% algodão com estampa exclusiva nas costas.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 119,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-verde">2</span>
+                        <img src="src/Img/Calça cargo bege no cabide.png" alt="Calça cargo bege com bolsos laterais e detalhes pretos">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Calça Cargo Urban</h3>
+                        <p>Bolsos laterais utilitários e ajuste no tornozelo.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 229,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-laranja">3</span>
+                        <img src="src/Img/Tênis de cano alto suspensos em cabide.png" alt="Boné preto Street Pulse com bordado branco">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Moletom Hoodie Heavy</h3>
+                        <p>Tecido encorpado e capuz duplo para dias frios.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 279,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">4</span>
+                        <img src="src/Img/Boné Street Pulse Verde Escuro.png" alt="Tênis de cano alto bege com detalhes em marrom">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Boné Dad Hat Logo</h3>
+                        <p>Ajuste traseiro em metal e logo bordado em alto relevo.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 89,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                
             </div>
         </section>
 
