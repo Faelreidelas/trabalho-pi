@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="src/css/style.css">
     <title>Street Pulse - Loja Virtual</title>
 </head>
 <body>
 
     <header>
-        <h1>Street Pulse</h1>
-        <p>Moda Urbana e Estilo Streetwear</p>
+        <div class="logo-area">
+            <h1>Street<span class="destaque">.</span>Pulse</h1>
+            <p>Moda Urbana e Estilo Streetwear</p>
+        </div>
         
         <nav>
             <ul>
@@ -21,92 +23,142 @@
                 <li><a href="#masculino">Masculino</a></li>
                 <li><a href="#feminino">Feminino</a></li>
                 <li><a href="#acessorios">Acessórios</a></li>
-                
-
-                <li id="carrinho"><i href="#carrinho" class="fa-solid fa-cart-flatbed-suitcase"></i><a >Carrinho (0)</a></li> 
-                <li id="login"><i href="#login" class="fa-regular fa-circle-user" ></i><a >Login</a></li>
             </ul>
         </nav>
+
+        <div class="acoes-usuario">
+            <a href="#carrinho" id="carrinho"><i class="fa-solid fa-cart-flatbed-suitcase"></i> Carrinho (0)</a>
+            <a href="#login" id="login"><i class="fa-regular fa-circle-user"></i> Login</a>
+        </div>
     </header>
 
     <main>
-        <section id="inicio">
-            <h2>Nova Coleção 2026</h2>
-            <p>A autenticidade das ruas agora no seu guarda-roupa. Frete grátis para todo o Brasil nas compras acima de R$ 250,00.</p>
-            <a href="#lancamentos">Ver Coleção</a>
+        <!-- Seção Hero / Início -->
+        <section class="inicio" id="inicio">
+            <div class="inicio-texto">
+                <span class="badge-destaque">Drop Exclusivo</span>
+                <h2> Roupas em Promoção <span class="destaque">2026</span></h2>
+                <p>A autenticidade das ruas agora no seu guarda-roupa. Frete grátis para todo o Brasil nas compras acima de <strong>R$ 250,00</strong>.</p>
+                <a href="#lancamentos" class="btn-principal">Ver Coleção</a>
+            </div>
+            <div class="inicio-imagem">
+                <img href="src/Img/roupa-modelo.jpg" alt="Coleção Streetwear 2026">
+            </div>
         </section>
 
-        <section id="lancamentos">
-            <h2>Destaques da Semana</h2>
+        <!-- Seção Lançamentos / Grid de Produtos -->
+        <section class="lancamentos" id="lancamentos">
+            <div class="titulo-secao">
+                <span>Catálogo</span>
+                <h2>Promoção da Semana</h2>
+                <p>Peças limitadas com modelagem exclusiva e tecido premium.</p>
+            </div>
             
-            <article>
-                <img src="camiseta-oversized.jpg" alt="Camiseta Oversized Preta Street Pulse">
-                <h3>Camiseta Oversized Pulse</h3>
-                <p>100% algodão com estampa exclusiva nas costas.</p>
-                <p><strong>R$ 119,90</strong></p>
-                <button type="button">Adicionar ao Carrinho</button>
-            </article>
+            <div class="grid-produtos">
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">Novo</span>
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=600&q=80" alt="Camiseta Oversized Preta Street Pulse">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Camiseta Oversized Pulse</h3>
+                        <p>100% algodão com estampa exclusiva nas costas.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 119,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
 
-            <article>
-                <img src="calca-cargo.jpg" alt="Calça Cargo Verde Militar">
-                <h3>Calça Cargo Urban</h3>
-                <p>Bolsos laterais utilitários e ajuste no tornozelo.</p>
-                <p><strong>R$ 229,90</strong></p>
-                <button type="button">Adicionar ao Carrinho</button>
-            </article>
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-verde">Mais Vendido</span>
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=600&q=80" alt="Calça Cargo Verde Militar">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Calça Cargo Urban</h3>
+                        <p>Bolsos laterais utilitários e ajuste no tornozelo.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 229,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
 
-            <article>
-                <img src="moletom-hoodie.jpg" alt="Moletom Canguru Cinza">
-                <h3>Moletom Hoodie Heavy</h3>
-                <p>Tecido encorpado e capuz duplo para dias frios.</p>
-                <p><strong>R$ 279,90</strong></p>
-                <button type="button">Adicionar ao Carrinho</button>
-            </article>
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-laranja">Heavyweight</span>
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80" alt="Moletom Canguru Cinza">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Moletom Hoodie Heavy</h3>
+                        <p>Tecido encorpado e capuz duplo para dias frios.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 279,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
 
-            <article>
-                <img src="bone-dadhat.jpg" alt="Boné Dad Hat Preto Bordado">
-                <h3>Boné Dad Hat Logo</h3>
-                <p>Ajuste traseiro em metal e logo bordado em alto relevo.</p>
-                <p><strong>R$ 89,90</strong></p>
-                <button type="button">Adicionar ao Carrinho</button>
-            </article>
+                <article class="card-produto">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">Acessório</span>
+                        <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=600&q=80" alt="Boné Dad Hat Preto Bordado">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Boné Dad Hat Logo</h3>
+                        <p>Ajuste traseiro em metal e logo bordado em alto relevo.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 89,90</span>
+                            <button type="button" class="btn-comprar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section id="newsletter">
+        <!-- Seção Newsletter -->
+        <section id="newsletter" class="newsletter-card">
+            <div class="icone-news">
+                <i class="fa-regular fa-envelope-open"></i>
+            </div>
             <h2>Fique por dentro dos Drops</h2>
-            <p>Cadastre seu e-mail para receber acesso antecipado às coleções limitadas.</p>
-            <form action="#" method="post">
-                <label for="email">Seu melhor e-mail:</label>
+            <p>Cadastre seu e-mail para receber acesso antecipado às coleções limitadas e cupons exclusivos.</p>
+            <form action="#" method="post" class="form-news">
                 <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
-                <button type="submit">Cadastrar</button>
+                <button type="submit" class="btn-principal">Cadastrar</button>
             </form>
         </section>
     </main>
 
     <footer>
-        <section>
-            <h3>Street Pulse</h3>
-            <p>Conectando cultura, música e estilo urbano desde 2026.</p>
-        </section>
+        <div class="footer-grid">
+            <section class="footer-col">
+                <h3>Street<span class="destaque">.</span>Pulse</h3>
+                <p>Conectando cultura, música e estilo urbano desde 2026.</p>
+            </section>
 
-        <nav>
-            <h4>Links Úteis</h4>
-            <ul>
-                <li><a href="#sobre">Sobre Nós</a></li>
-                <li><a href="#trocas">Política de Trocas e Devoluções</a></li>
-                <li><a href="#entrega">Prazos de Entrega</a></li>
-                <li><a href="#contato">Fale Conosco</a></li>
-            </ul>
-        </nav>
+            <nav class="footer-col">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#trocas">Política de Trocas e Devoluções</a></li>
+                    <li><a href="#entrega">Prazos de Entrega</a></li>
+                    <li><a href="#contato">Fale Conosco</a></li>
+                </ul>
+            </nav>
 
-        <section>
-            <h4>Atendimento</h4>
-            <p>E-mail: contato@streetpulse.com.br</p>
-            <p>WhatsApp: (11) 99999-9999</p>
-            <p>Horário: Segunda a Sexta, das 9h às 18h</p>
-        </section>
+            <section class="footer-col">
+                <h4>Atendimento</h4>
+                <p><i class="fa-regular fa-envelope"></i> contato@streetpulse.com.br</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (11) 99999-9999</p>
+                <p><i class="fa-regular fa-clock"></i> Seg a Sex, das 9h às 18h</p>
+            </section>
+        </div>
 
-        <p>&copy; 2026 Street Pulse. Todos os direitos reservados.</p>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Street Pulse. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
 </body>
