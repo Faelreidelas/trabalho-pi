@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../Css/carrinho.css">
+	<script src="../Javascript/carrinho.js" defer></script>
+	<title>Carrinho - Street Pulse</title>
+</head>
+<body>
+	<header class="topo">
+		<a class="marca" href="../../index.html" aria-label="Street Pulse, página inicial">
+			<span>Street<span class="marca-destaque">.</span>Pulse</span>
+			<small>Moda urbana e estilo streetwear</small>
+		</a>
+		<a class="voltar" href="../../index.html">Continuar comprando</a>
+	</header>
+
+	<main class="pagina-carrinho">
+		<div class="cabecalho-pagina">
+			<span class="etiqueta">SUA SACOLA</span>
+			<h1>Meu carrinho</h1>
+			<p>Confira seus produtos antes de finalizar.</p>
+		</div>
+
+		<div class="conteudo-carrinho">
+			<section class="lista-produtos" id="lista-produtos" aria-label="Produtos no carrinho"></section>
+
+			<aside class="resumo-pedido" aria-label="Resumo do pedido">
+				<h2>Resumo do pedido</h2>
+				<div class="linha-resumo">
+					<span>Subtotal</span>
+					<span id="subtotal">R$ 0,00</span>
+				</div>
+				<div class="linha-resumo frete">
+					<span>Frete</span>
+					<span>A calcular</span>
+				</div>
+				<div class="linha-total">
+					<strong>Total</strong>
+					<strong id="total">R$ 0,00</strong>
+				</div>
+				<button class="botao-finalizar" type="button">Finalizar compra</button>
+				<p class="aviso-pagamento">O frete será calculado na próxima etapa.</p>
+			</aside>
+		</div>
+	</main>
+</body>
+</html>
