@@ -1,0 +1,398 @@
+:root {
+    --cor-principal: #F6F2EA;
+    --cor-fundo: #FFFFFF;
+    --cor-header: #EAE3D5;
+    --cor-texto-principal: #464554;
+    --cor-titulo-principal: #000000;
+    --cor-secundaria: #4338CA;
+    --cor-fundo-icone: #DEE8FF;
+    --cor-cofirmacao: #006A61;
+    --cor-fundo-css: #89f5e780;
+    --cor-fundo-responsivo: #FFDCC3;
+    --cor-icone-responsivo: #5C2F00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-principal);
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.2s ease;
+}
+
+/* Header (Mantido com as cores originais do seu projeto) */
+header {
+    background-color: var(--cor-header);
+    min-height: 9vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo-area h1 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--cor-titulo-principal);
+    line-height: 1;
+}
+
+.logo-area p {
+    font-size: 0.75rem;
+    color: var(--cor-texto-principal);
+    margin-top: 2px;
+}
+
+.destaque {
+    color: var(--cor-secundaria);
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header ul li a {
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+header ul li a:hover {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+.acoes-usuario {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.acoes-usuario a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.acoes-usuario a i {
+    color: var(--cor-secundaria);
+    font-size: 1.2rem;
+}
+
+.acoes-usuario a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Estrutura Geral da Página de Login */
+.pagina-login {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Área Central com Imagem de Fundo Urbana */
+.login-hero {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 20px 60px 20px;
+    /* Troque o caminho abaixo pela sua imagem de fundo urbana */
+    background-image: linear-gradient(rgba(10, 14, 24, 0.55), rgba(10, 14, 24, 0.65)), url("../../Img/Jovem\ Caminhando\ no\ Beco\ Chuvoso.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Card Central Translúcido (Glassmorphism) */
+.login-glass-card {
+    width: 100%;
+    max-width: 680px;
+    background: rgba(24, 30, 44, 0.55);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    padding: 42px 48px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    color: var(--cor-fundo);
+}
+
+.login-header-card {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.login-header-card h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--cor-fundo);
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.login-header-card p {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* Bloco dos Botões ADM e Cliente */
+.seletor-perfil-wrapper {
+    background: rgba(18, 22, 36, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 26px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.card-perfil {
+    border-radius: 10px;
+    padding: 22px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.05rem;
+    transition: all 0.25s ease;
+    border: 2px solid transparent;
+    text-align: center;
+}
+
+.card-perfil i {
+    font-size: 1.8rem;
+}
+
+/* Estilo Botão ADM */
+.perfil-adm {
+    background-color: #251F6E;
+    color: var(--cor-fundo);
+    border-color: rgba(137, 245, 231, 0.45);
+}
+
+/* Estilo Botão Cliente */
+.perfil-cliente {
+    background-color: #9BF6EE;
+    color: #0B192C;
+}
+
+/* Destaque visual ao selecionar ADM ou Cliente */
+#perfil-adm:checked + .perfil-adm {
+    border-color: #89F5E7;
+    box-shadow: 0 0 18px rgba(137, 245, 231, 0.45);
+    transform: translateY(-2px);
+}
+
+#perfil-cliente:checked + .perfil-cliente {
+    border-color: var(--cor-fundo);
+    box-shadow: 0 0 22px rgba(155, 246, 238, 0.65);
+    transform: translateY(-2px);
+}
+
+/* Divisor "OU USE SEU E-MAIL" */
+.divisor-login {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+.divisor-login::before,
+.divisor-login::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Inputs do Formulário */
+.form-login-glass {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-login-glass input {
+    width: 100%;
+    padding: 14px 18px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    color: var(--cor-fundo);
+    font-size: 0.95rem;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-login-glass input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.form-login-glass input:focus {
+    border-color: #9BF6EE;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Botões Inferiores */
+.botoes-login-glass {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.btn-entrar-principal {
+    background-color: var(--cor-cofirmacao);
+    color: var(--cor-fundo);
+    border: 1.5px solid #89F5E7;
+    padding: 14px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-entrar-principal:hover {
+    filter: brightness(1.12);
+    transform: translateY(-1px);
+}
+
+.btn-cancelar-glass {
+    background-color: #FFB36B;
+    color: #1A1A1A;
+    border: none;
+    padding: 14px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.btn-cancelar-glass:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+/* Links abaixo dos botões */
+.links-auxiliares {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.links-auxiliares a {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.links-auxiliares a:hover {
+    color: #9BF6EE;
+}
+
+/* Footer (Mantido com as cores originais do seu projeto) */
+.login-footer {
+    background-color: var(--cor-header);
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 18px 6%;
+    color: var(--cor-texto-principal);
+    font-size: 0.9rem;
+}
+
+.footer-login-conteudo {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header nav {
+        order: 3;
+        width: 100%;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+        padding-top: 10px;
+    }
+
+    header ul {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .login-hero {
+        padding-top: 165px;
+    }
+
+    .login-glass-card {
+        padding: 30px 22px;
+    }
+
+    .seletor-perfil-wrapper,
+    .botoes-login-glass {
+        grid-template-columns: 1fr;
+    }
+
+    .links-auxiliares,
+    .footer-login-conteudo {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}

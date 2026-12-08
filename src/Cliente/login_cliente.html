@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Street Pulse</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../../src/Cliente/Css_cliente/login.css">
+</head>
+<body class="pagina-login">
+
+    <header>
+        <div class="logo-area">
+            <h1>Street <span class="destaque">Pulse</span></h1>
+            <p>Moda Urbana e Estilo Streetwear</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="../../../index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="../../../src/Pag/lancamentos.html">Drops</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+
+        <div class="acoes-usuario">
+            <a href="../../../src/Pag/lancamentos.html"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
+        </div>
+    </header>
+
+    <main class="login-hero">
+        <section class="login-glass-card">
+            <div class="login-header-card">
+                <h2>ESCOLHA COMO ACESSAR</h2>
+                <p>Selecione o seu perfil abaixo:</p>
+            </div>
+
+            <!-- Seletor de Perfil (ADM vs Cliente) -->
+            <div class="seletor-perfil-wrapper">
+                <input type="radio" name="tipo_perfil" id="perfil-adm" value="adm" checked hidden>
+                <label for="perfil-adm" class="card-perfil perfil-adm">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>ADM (Administrador)</span>
+                </label>
+
+                <input type="radio" name="tipo_perfil" id="perfil-cliente" value="cliente" hidden>
+                <label for="perfil-cliente" class="card-perfil perfil-cliente">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>CLIENTE</span>
+                </label>
+            </div>
+
+            <!-- Divisor -->
+            <div class="divisor-login">
+                <span>OU USE SEU E-MAIL</span>
+            </div>
+
+            <!-- Formulário -->
+            <form action="#" method="POST" class="form-login-glass">
+                <input type="email" name="email" placeholder="E-mail" required>
+                <input type="password" name="senha" placeholder="Senha" required>
+
+                <div class="botoes-login-glass">
+                    <button type="submit" class="btn-entrar-principal">ENTRAR (Entrada Principal)</button>
+                    <a href="../../../index.html" class="btn-cancelar-glass">CANCELAR</a>
+                </div>
+
+                <div class="links-auxiliares">
+                    <a href="recuperar-senha.html">Esqueci minha senha?</a>
+                    <span>Não tem uma conta? <a href="cadastro.html">Cadastre-se</a></span>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="login-footer">
+        <div class="footer-login-conteudo">
+            <p>&copy; 2026 Street Pulse. Todos os direitos reservados.</p>
+            <p>lukascarneirotavares20@gmail.com | (61) 9 9284-6666</p>
+        </div>
+    </footer>
+
+</body>
+</html>
