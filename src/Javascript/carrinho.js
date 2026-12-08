@@ -115,18 +115,20 @@ document.querySelectorAll('.btn-comprar').forEach(botao => {
 
         if (!nome || !imagem || !Number.isFinite(preco) || preco <= 0) return;
 
+        const urlImagem = new URL(imagem.getAttribute('src'), document.baseURI).href;
         const produtos = lerCarrinho();
-        const id = nome.toLocaleLowerCase('pt-BR');
-        const existente = produtos.find(produto => produto.id === id);
+        const id = `${nome.toLocaleLowerCase('pt-BR')}|${urlImagem}`;
+        const existente = produtos.find(produto => produto.id === id || produto.imagem === urlImagem);
 
         if (existente) {
-            existente.quantidade += 1;
+            existente.id = id;
+            existente.quantidade = (Number.parseInt(existente.quantidade, 10) || 1) + 1;
         } else {
             produtos.push({
                 id,
                 nome,
                 preco,
-                imagem: new URL(imagem.getAttribute('src'), document.baseURI).href,
+                imagem: urlImagem,
                 quantidade: 1
             });
         }
