@@ -480,8 +480,10 @@ footer {
 }
 .carrossel-container {
     position: relative;
-    width: 100%;
-    max-width: 1000px; /* Ajuste conforme a largura do seu layout */
+    width: 110%;
+    margin-top: 300%;
+    height: 120%;
+    max-width: 4000px; /* Ajuste conforme a largura do seu layout */
     margin: 0 auto;
     overflow: hidden;
     border-radius: 12px;
@@ -562,4 +564,8 @@ footer {
 .dot:hover {
     background-color: #fff;
     transform: scale(1.2);
+}
+
+#2{
+    height: 10px;
 }
