@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../../src/Cliente/Css_cliente/login.css">
 </head>
-<body class="pagina-login">
+<body class="pagina-auth">
 
     <header>
         <div class="logo-area">
@@ -19,62 +19,55 @@
             <p>Moda Urbana e Estilo Streetwear</p>
         </div>
 
-        <nav>
-            <ul>
-                <li><a href="../../../index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="../../../src/Pag/lancamentos.html">Drops</a></li>
-                <li><a href="contato.html">Fale Conosco</a></li>
-            </ul>
-        </nav>
+        
 
         <div class="acoes-usuario">
             <a href="../../../src/Pag/lancamentos.html"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
         </div>
     </header>
 
-    <main class="login-hero">
-        <section class="login-glass-card">
-            <div class="login-header-card">
-                <h2>ESCOLHA COMO ACESSAR</h2>
-                <p>Selecione o seu perfil abaixo:</p>
-            </div>
+    <main class="auth-hero">
+        <section class="auth-split-box" aria-label="Acesso à conta">
+            <aside class="auth-side-panel">
+                <h2>NÃO TEM LOGIN?</h2>
+                <p>Crie sua conta na Street Pulse para acompanhar seus drops, pedidos e favoritos.</p>
+                <a href="cadastro_cliente.html" class="btn-outline-destaque">CADASTRE-SE AQUI</a>
+            </aside>
 
-            <!-- Seletor de Perfil (ADM vs Cliente) -->
-            <div class="seletor-perfil-wrapper">
-                <input type="radio" name="tipo_perfil" id="perfil-adm" value="adm" checked hidden>
-                <label for="perfil-adm" class="card-perfil perfil-adm">
-                    <i class="fa-solid fa-gear"></i>
-                    <span>ADM (Administrador)</span>
-                </label>
-
-                <input type="radio" name="tipo_perfil" id="perfil-cliente" value="cliente" hidden>
-                <label for="perfil-cliente" class="card-perfil perfil-cliente">
-                    <i class="fa-solid fa-bag-shopping"></i>
-                    <span>CLIENTE</span>
-                </label>
-            </div>
-
-            <!-- Divisor -->
-            <div class="divisor-login">
-                <span>OU USE SEU E-MAIL</span>
-            </div>
-
-            <!-- Formulário -->
-            <form action="#" method="POST" class="form-login-glass">
-                <input type="email" name="email" placeholder="E-mail" required>
-                <input type="password" name="senha" placeholder="Senha" required>
-
-                <div class="botoes-login-glass">
-                    <button type="submit" class="btn-entrar-principal">ENTRAR (Entrada Principal)</button>
-                    <a href="../../../index.html" class="btn-cancelar-glass">CANCELAR</a>
+            <div class="auth-form-panel">
+                <div class="auth-titulo-bloco">
+                    <h2>ENTRAR</h2>
+                    <span>ÁREA DO CLIENTE E ADM</span>
                 </div>
 
-                <div class="links-auxiliares">
-                    <a href="recuperar-senha.html">Esqueci minha senha?</a>
-                    <span>Não tem uma conta? <a href="cadastro.html">Cadastre-se</a></span>
+                <div class="seletor-perfil-wrapper">
+                    <input type="radio" name="tipo_perfil" id="perfil-adm" value="adm" checked hidden>
+                    <label for="perfil-adm" class="card-perfil perfil-adm">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>ADM</span>
+                    </label>
+
+                    <input type="radio" name="tipo_perfil" id="perfil-cliente" value="cliente" hidden>
+                    <label for="perfil-cliente" class="card-perfil perfil-cliente">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>CLIENTE</span>
+                    </label>
                 </div>
-            </form>
+
+                <form action="#" method="POST" class="form-auth">
+                    <input type="email" name="email" placeholder="E-mail" required>
+                    <input type="password" name="senha" placeholder="Senha" required>
+
+                    <div class="botoes-auth">
+                        <button type="submit" class="btn-primario-auth">ACESSAR SISTEMA</button>
+                        <a href="../../index.html" class="btn-cancelar-auth">CANCELAR</a>
+                    </div>
+
+                    <div class="links-auxiliares">
+                        <a href="recuperar-senha.html">Esqueci minha senha?</a>
+                    </div>
+                </form>
+            </div>
         </section>
     </main>
 
