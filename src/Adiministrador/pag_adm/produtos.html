@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../Css_adm/adm.css">
+    <title>Produtos | Street Pulse</title>
+</head>
+<body class="painel-adm-body">
+
+    <!-- Menu Lateral (Sidebar) -->
+    <aside class="sidebar-adm" aria-label="Menu lateral administrativo">
+        <div class="sidebar-logo">
+            <h1>Street <span class="destaque">Pulse</span></h1>
+            <p>ADMINISTRAÇÃO</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <a href="../adm.html" class="nav-item">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Usuários</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="produtos.html" class="nav-item ativo">
+                        <i class="fa-solid fa-shirt"></i>
+                        <span>Produtos</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="drop_promocao.html" class="nav-item">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>Drops &amp; Promoções</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pedidos.html" class="nav-item">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>Pedidos</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="faturamento.html" class="nav-item">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Faturamento</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="../index.html" class="btn-sair">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <div class="adm-wrapper">
+        <!-- Barra Superior -->
+        <header class="topbar-adm">
+            <div class="topbar-titulo">
+                <h2>Produtos &amp; Estoque</h2>
+            </div>
+
+            <div class="topbar-usuario">
+                <span>Olá, <strong>Administrador</strong></span>
+                <div class="avatar-adm">AD</div>
+            </div>
+        </header>
+
+        <!-- Área Principal -->
+        <main class="adm-conteudo">
+            <!-- 4 Cards de Indicadores de Produtos -->
+            <section class="grid-kpis" aria-label="Indicadores de produtos">
+                <article class="card-kpi kpi-roxo">
+                    <span class="kpi-label">PRODUTOS CADASTRADOS</span>
+                    <strong class="kpi-valor">0</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-shirt"></i> Catálogo ativo
+                    </span>
+                </article>
+
+                <article class="card-kpi kpi-verde">
+                    <span class="kpi-label">ITENS EM ESTOQUE</span>
+                    <strong class="kpi-valor">0</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-boxes-stacked"></i> Unidades disponíveis
+                    </span>
+                </article>
+
+                <article class="card-kpi kpi-laranja">
+                    <span class="kpi-label">ESTOQUE BAIXO</span>
+                    <strong class="kpi-valor">0</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-triangle-exclamation"></i> Reposição necessária
+                    </span>
+                </article>
+
+                <article class="card-kpi kpi-azul">
+                    <span class="kpi-label">VALOR EM ESTOQUE</span>
+                    <strong class="kpi-valor">R$ 0,00</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-tag"></i> Total estimado
+                    </span>
+                </article>
+            </section>
+
+            <!-- Barra de Filtro e Busca de Produtos -->
+            <section class="card-filtro-pedidos" aria-label="Filtrar produtos">
+                <div class="filtro-busca">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="busca-produto" placeholder="Buscar produto por nome, código ou categoria...">
+                </div>
+
+                <div class="filtro-status">
+                    <label for="filtro-categoria-select" class="sr-only">Filtrar por categoria</label>
+                    <select id="filtro-categoria-select">
+                        <option value="todas">Todas as categorias</option>
+                        <option value="camisetas">Camisetas</option>
+                        <option value="moletons">Moletons &amp; Hoodies</option>
+                        <option value="calcas">Calças &amp; Cargo</option>
+                        <option value="acessorios">Acessórios</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Tabela de Produtos -->
+            <section class="card-tabela" id="produtos" aria-label="Lista de produtos cadastrados">
+                <div class="tabela-header">
+                    <h3>Produtos Cadastrados</h3>
+                    <span class="badge-paginacao">0 produtos encontrados</span>
+                </div>
+
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>PRODUTO</th>
+                                <th>CATEGORIA</th>
+                                <th>PREÇO</th>
+                                <th>ESTOQUE</th>
+                                <th>STATUS</th>
+                                <th>AÇÕES</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="linha-vazia">
+                                <td colspan="7">
+                                    <div class="estado-vazio">
+                                        <i class="fa-solid fa-shirt"></i>
+                                        <p>Nenhum produto cadastrado no momento.</p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

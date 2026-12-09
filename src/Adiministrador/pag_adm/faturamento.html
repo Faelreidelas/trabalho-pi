@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../Css_adm/adm.css">
+    <title>Faturamento | Street Pulse</title>
+</head>
+<body class="painel-adm-body">
+
+    <!-- Menu Lateral (Sidebar) -->
+    <aside class="sidebar-adm" aria-label="Menu lateral administrativo">
+        <div class="sidebar-logo">
+            <h1>Street <span class="destaque">Pulse</span></h1>
+            <p>ADMINISTRAÇÃO</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <a href="../adm.html" class="nav-item">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Usuários</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="produtos.html" class="nav-item">
+                        <i class="fa-solid fa-shirt"></i>
+                        <span>Produtos</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="drop_promocao.html" class="nav-item">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>Drops &amp; Promoções</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pedidos.html" class="nav-item">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>Pedidos</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="faturamento.html" class="nav-item ativo">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Faturamento</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="../index.html" class="btn-sair">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <div class="adm-wrapper">
+        <!-- Barra Superior -->
+        <header class="topbar-adm">
+            <div class="topbar-titulo">
+                <h2>Faturamento &amp; Resultado</h2>
+            </div>
+
+            <div class="topbar-usuario">
+                <span>Olá, <strong>Administrador</strong></span>
+                <div class="avatar-adm">AD</div>
+            </div>
+        </header>
+
+        <!-- Área Principal -->
+        <main class="adm-conteudo">
+            <!-- 4 Cards de Indicadores Financeiros -->
+            <section class="grid-kpis" aria-label="Indicadores financeiros">
+                <article class="card-kpi kpi-roxo">
+                    <span class="kpi-label">VALOR TOTAL DOS PEDIDOS</span>
+                    <strong class="kpi-valor">R$ 0,00</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-bag-shopping"></i> Soma de todos os pedidos
+                    </span>
+                </article>
+
+                <article class="card-kpi kpi-laranja">
+                    <span class="kpi-label">CUSTOS E DESPESAS</span>
+                    <strong class="kpi-valor">R$ 0,00</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-receipt"></i> Produtos, frete e operação
+                    </span>
+                </article>
+
+                <article class="card-kpi kpi-verde">
+                    <span class="kpi-label">LUCRO / PREJUÍZO</span>
+                    <strong class="kpi-valor">R$ 0,00</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-wallet"></i> Resultado líquido
+                    </span>
+                </article>
+
+                <article class="card-kpi kpi-azul">
+                    <span class="kpi-label">TICKET MÉDIO</span>
+                    <strong class="kpi-valor">R$ 0,00</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-percent"></i> Média por pedido
+                    </span>
+                </article>
+            </section>
+
+            <!-- Espaço para Gráfico de Linha -->
+            <section class="card-tabela" id="grafico-financeiro" aria-label="Gráfico de lucro ou prejuízo">
+                <div class="tabela-header">
+                    <h3>Gráfico de Linha — Lucro ou Prejuízo</h3>
+                    <span class="badge-paginacao">Sem movimentação</span>
+                </div>
+
+                <div class="grafico-container">
+                    <div class="estado-vazio">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <p>Gráfico de linha de lucro e prejuízo aguardando dados.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tabela de Movimentação -->
+            <section class="card-tabela" aria-label="Detalhamento do faturamento">
+                <div class="tabela-header">
+                    <h3>Detalhamento dos Pedidos e Resultado</h3>
+                    <span class="badge-paginacao">0 registros encontrados</span>
+                </div>
+
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>PERÍODO / PEDIDO</th>
+                                <th>VALOR DOS PEDIDOS</th>
+                                <th>CUSTOS</th>
+                                <th>LUCRO / PREJUÍZO</th>
+                                <th>SITUAÇÃO</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="linha-vazia">
+                                <td colspan="5">
+                                    <div class="estado-vazio">
+                                        <i class="fa-regular fa-folder-open"></i>
+                                        <p>Nenhum registro financeiro cadastrado no momento.</p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
