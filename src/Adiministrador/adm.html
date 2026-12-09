@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="Css_adm/adm.css">
@@ -11,7 +13,7 @@
 <body class="painel-adm-body">
 
     <!-- Menu Lateral (Sidebar) -->
-    <aside class="sidebar-adm">
+    <aside class="sidebar-adm" aria-label="Menu lateral administrativo">
         <div class="sidebar-logo">
             <h1>Street <span class="destaque">Pulse</span></h1>
             <p>ADMINISTRAÇÃO</p>
@@ -74,118 +76,109 @@
             </div>
         </header>
 
-        <!-- Área Principal com Conteúdo e Coluna Lateral para Adicionar ADMs -->
-        <div class="adm-workspace">
-            <main class="adm-conteudo">
-                <!-- 4 Cards de Indicadores Zerados -->
-                <section class="grid-kpis" aria-label="Indicadores da loja">
-                    <article class="card-kpi kpi-roxo">
-                        <span class="kpi-label">PESSOAS CADASTRADAS</span>
-                        <strong class="kpi-valor">0</strong>
-                        <span class="kpi-sub">
-                            <i class="fa-solid fa-users"></i> Usuários ativos
-                        </span>
-                    </article>
+        <!-- Área Principal -->
+        <main class="adm-conteudo">
+            <!-- 4 Cards de Indicadores -->
+            <section class="grid-kpis" aria-label="Indicadores da loja">
+                <article class="card-kpi kpi-roxo">
+                    <span class="kpi-label">PESSOAS CADASTRADAS</span>
+                    <strong class="kpi-valor">0</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-users"></i> Usuários ativos
+                    </span>
+                </article>
 
-                    <article class="card-kpi kpi-verde">
-                        <span class="kpi-label">LUCRO REALIZADO</span>
-                        <strong class="kpi-valor">R$ 0,00</strong>
-                        <span class="kpi-sub">
-                            <i class="fa-solid fa-wallet"></i> Caixa Street Pulse
-                        </span>
-                    </article>
+                <article class="card-kpi kpi-verde">
+                    <span class="kpi-label">LUCRO REALIZADO</span>
+                    <strong class="kpi-valor">R$ 0,00</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-wallet"></i> Caixa Street Pulse
+                    </span>
+                </article>
 
-                    <article class="card-kpi kpi-laranja">
-                        <span class="kpi-label">PEDIDOS PENDENTES</span>
-                        <strong class="kpi-valor">0</strong>
-                        <span class="kpi-sub">
-                            <i class="fa-solid fa-box-open"></i> Aguardando envio
-                        </span>
-                    </article>
+                <article class="card-kpi kpi-laranja">
+                    <span class="kpi-label">PEDIDOS PENDENTES</span>
+                    <strong class="kpi-valor">0</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-box-open"></i> Aguardando envio
+                    </span>
+                </article>
 
-                    <article class="card-kpi kpi-azul">
-                        <span class="kpi-label">TAXA DE CONVERSÃO</span>
-                        <strong class="kpi-valor">0.0%</strong>
-                        <span class="kpi-sub">
-                            <i class="fa-solid fa-circle-check"></i> Rendimento mensal
-                        </span>
-                    </article>
-                </section>
+                <article class="card-kpi kpi-azul">
+                    <span class="kpi-label">TAXA DE CONVERSÃO</span>
+                    <strong class="kpi-valor">0.0%</strong>
+                    <span class="kpi-sub">
+                        <i class="fa-solid fa-circle-check"></i> Rendimento mensal
+                    </span>
+                </article>
+            </section>
 
-                <!-- Tabela de Últimos Usuários Cadastrados (Vazia) -->
-                <section class="card-tabela" id="usuarios">
-                    <div class="tabela-header">
-                        <h3>Últimos Usuários Cadastrados</h3>
-                        <span class="badge-paginacao">0 registros encontrados</span>
-                    </div>
-
-                    <div class="tabela-responsiva">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>ID</th>
-                                    <th>NOME</th>
-                                    <th>E-MAIL</th>
-                                    <th>PERFIL</th>
-                                    <th>DATA DE CADASTRO</th>
-                                    <th>AÇÕES</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr class="linha-vazia">
-                                    <td colspan="6">
-                                        <div class="estado-vazio">
-                                            <i class="fa-regular fa-folder-open"></i>
-                                            <p>Nenhum registro cadastrado no momento.</p>
-                                        </div>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </section>
-            </main>
-
-            <!-- Coluna Lateral Direita: Adicionar ADMs -->
-            <aside class="painel-add-adm" aria-label="Adicionar novo administrador">
-                <div class="add-adm-header">
-                    <span class="badge-adm-lateral"><i class="fa-solid fa-user-shield"></i> EQUIPE ADM</span>
-                    <h3>Adicionar ADM</h3>
-                    <p>Cadastre um novo administrador para gerenciar a loja.</p>
+            <!-- Tabela de Usuários Cadastrados -->
+            <section class="card-tabela" id="usuarios" aria-label="Usuários cadastrados">
+                <div class="tabela-header">
+                    <h3>Últimos Usuários Cadastrados</h3>
+                    <span class="badge-paginacao">0 registros encontrados</span>
                 </div>
 
-                <form action="#" method="POST" class="form-add-adm">
-                    <div class="campo-adm">
-                        <label for="adm-nome">Nome completo</label>
-                        <input type="text" id="adm-nome" name="nome" placeholder="Nome do administrador" required>
-                    </div>
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>NOME</th>
+                                <th>E-MAIL</th>
+                                <th>PERFIL</th>
+                                <th>DATA DE CADASTRO</th>
+                                <th>AÇÕES</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="linha-vazia">
+                                <td colspan="6">
+                                    <div class="estado-vazio">
+                                        <i class="fa-regular fa-folder-open"></i>
+                                        <p>Nenhum registro cadastrado no momento.</p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
 
-                    <div class="campo-adm">
-                        <label for="adm-email">E-mail</label>
-                        <input type="email" id="adm-email" name="email" placeholder="adm@streetpulse.com" required>
-                    </div>
+            <!-- Tabela de Administradores Cadastrados -->
+            <section class="card-tabela" id="administradores" aria-label="Administradores cadastrados">
+                <div class="tabela-header">
+                    <h3>Últimos Administradores Cadastrados</h3>
+                    <span class="badge-paginacao">0 registros encontrados</span>
+                </div>
 
-                    <div class="campo-adm">
-                        <label for="adm-senha">Senha temporária</label>
-                        <input type="password" id="adm-senha" name="senha" placeholder="Mínimo 8 caracteres" required>
-                    </div>
-
-                    <div class="campo-adm">
-                        <label for="adm-cargo">Nível de acesso</label>
-                        <select id="adm-cargo" name="cargo">
-                            <option value="gerente">Gerente da Loja</option>
-                            <option value="estoque">Controle de Drops e Estoque</option>
-                            <option value="atendimento">Pedidos e Atendimento</option>
-                        </select>
-                    </div>
-
-                    <button type="submit" class="btn-add-adm">
-                        <i class="fa-solid fa-user-plus"></i>
-                        <span>Adicionar ADM</span>
-                    </button>
-                </form>
-            </aside>
-        </div>
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>NOME</th>
+                                <th>E-MAIL</th>
+                                <th>PERFIL</th>
+                                <th>DATA DE CADASTRO</th>
+                                <th>AÇÕES</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="linha-vazia">
+                                <td colspan="6">
+                                    <div class="estado-vazio">
+                                        <i class="fa-regular fa-folder-open"></i>
+                                        <p>Nenhum administrador cadastrado no momento.</p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
     </div>
 
 </body>

@@ -21,6 +21,10 @@
     font-style: normal;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body.painel-adm-body {
     background-color: var(--cor-principal);
     color: var(--cor-texto-principal);
@@ -135,13 +139,14 @@ a {
     background-color: rgba(185, 28, 28, 0.1);
 }
 
-/* Área Direita (Topbar + Workspace) */
+/* Área Direita (Topbar + Conteúdo) */
 .adm-wrapper {
     flex: 1;
     margin-left: 250px;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    min-width: 0;
 }
 
 /* Barra Superior */
@@ -190,27 +195,21 @@ a {
     justify-content: center;
 }
 
-/* Workspace: Conteúdo Principal + Coluna Lateral de Adicionar ADM */
-.adm-workspace {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 330px;
-    gap: 24px;
-    padding: 28px 32px;
-    align-items: start;
-    width: 100%;
-}
-
+/* Conteúdo Principal */
 .adm-conteudo {
     display: flex;
     flex-direction: column;
     gap: 28px;
-    min-width: 0;
+    padding: 28px 32px;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 /* Grid dos 4 KPIs */
 .grid-kpis {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 18px;
 }
 
@@ -336,7 +335,7 @@ tbody td {
 
 /* Estado Vazio da Tabela */
 .estado-vazio {
-    padding: 44px 20px;
+    padding: 48px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -357,119 +356,10 @@ tbody td {
     font-weight: 500;
 }
 
-/* Painel Lateral para Adicionar ADMs */
-.painel-add-adm {
-    background-color: var(--cor-fundo);
-    border-radius: 16px;
-    padding: 24px 22px;
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
-    position: sticky;
-    top: 104px;
-}
-
-.add-adm-header {
-    padding-bottom: 16px;
-    margin-bottom: 18px;
-    border-bottom: 1px solid #EFECE6;
-}
-
-.badge-adm-lateral {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background-color: var(--cor-fundo-icone);
-    color: var(--cor-secundaria);
-    padding: 5px 12px;
-    border-radius: 20px;
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    margin-bottom: 10px;
-}
-
-.add-adm-header h3 {
-    font-family: "Plus Jakarta Sans", sans-serif;
-    font-size: 1.25rem;
-    font-weight: 800;
-    color: var(--cor-titulo-principal);
-    margin-bottom: 4px;
-}
-
-.add-adm-header p {
-    font-size: 0.88rem;
-    line-height: 1.45;
-    color: var(--cor-texto-principal);
-}
-
-.form-add-adm {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
-
-.campo-adm {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.campo-adm label {
-    font-size: 0.84rem;
-    font-weight: 700;
-    color: var(--cor-titulo-principal);
-}
-
-.campo-adm input,
-.campo-adm select {
-    width: 100%;
-    padding: 11px 14px;
-    border-radius: 10px;
-    border: 1.5px solid #DDD6C7;
-    background-color: var(--cor-principal);
-    color: var(--cor-titulo-principal);
-    font-size: 0.92rem;
-    outline: none;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.campo-adm input:focus,
-.campo-adm select:focus {
-    border-color: var(--cor-secundaria);
-    background-color: var(--cor-fundo);
-}
-
-.btn-add-adm {
-    margin-top: 6px;
-    width: 100%;
-    padding: 13px 16px;
-    border: none;
-    border-radius: 10px;
-    background-color: var(--cor-secundaria);
-    color: var(--cor-fundo);
-    font-size: 0.95rem;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    cursor: pointer;
-    transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.btn-add-adm:hover {
-    opacity: 0.92;
-    transform: translateY(-2px);
-}
-
 /* Responsividade */
 @media (max-width: 1200px) {
-    .adm-workspace {
-        grid-template-columns: 1fr;
-    }
-
-    .painel-add-adm {
-        position: static;
+    .grid-kpis {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -497,7 +387,7 @@ tbody td {
     }
 
     .topbar-adm,
-    .adm-workspace {
+    .adm-conteudo {
         padding: 20px;
     }
 

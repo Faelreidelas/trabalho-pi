@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar ADM | Street Pulse</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../Css_adm/cadastro_adm.css">
+</head>
+<body class="pagina-auth">
+
+    <header>
+        <div class="logo-area">
+            <h1>Street <span class="destaque">Pulse</span></h1>
+            <p>Moda Urbana e Estilo Streetwear</p>
+        </div>
+
+
+        <div class="acoes-usuario">
+            <a href="../adm.html"><i class="fa-solid fa-shield-halved"></i> Painel ADM</a>
+        </div>
+    </header>
+
+    <main class="auth-hero">
+        <section class="auth-split-box" aria-label="Adicionar novo administrador">
+            
+            <!-- Coluna Esquerda Informativa -->
+            <aside class="auth-side-panel">
+                <span class="badge-adm-lateral"><i class="fa-solid fa-user-shield"></i> EQUIPE ADM</span>
+                <h2>GESTÃO DE EQUIPE</h2>
+                <p>Conceda acesso administrativo para novos membros gerenciarem drops, pedidos ou o sistema completo da Street Pulse.</p>
+                <a href="../adm.html" class="btn-outline-destaque">VOLTAR AO PAINEL</a>
+            </aside>
+
+            <!-- Coluna Direita com Formulário -->
+            <div class="auth-form-panel">
+                <div class="auth-titulo-bloco">
+                    <h2>ADICIONAR ADM</h2>
+                    <span>CADASTRO DE NOVO ADMINISTRADOR</span>
+                </div>
+
+                <form action="#" method="POST" class="form-auth">
+                    <div class="campo-adm">
+                        <label for="adm-nome">Nome completo</label>
+                        <input type="text" id="adm-nome" name="nome" placeholder="Nome do administrador" required>
+                    </div>
+
+                    <div class="campo-adm">
+                        <label for="adm-email">E-mail</label>
+                        <input type="email" id="adm-email" name="email" placeholder="adm@streetpulse.com" required>
+                    </div>
+
+                    <div class="campo-adm">
+                        <label for="adm-senha">Senha temporária</label>
+                        <input type="password" id="adm-senha" name="senha" placeholder="Mínimo 8 caracteres" minlength="8" required>
+                    </div>
+
+                    <div class="campo-adm">
+                        <label for="adm-cargo">Nível de acesso</label>
+                        <select id="adm-cargo" name="cargo" required>
+                            <option value="gerente">Gerente da Loja</option>
+                            <option value="estoque">Controle de Drops e Estoque</option>
+                            <option value="atendimento">Pedidos e Atendimento</option>
+                            <option value="total">Controle Total</option>
+                        </select>
+                    </div>
+
+                    <div class="botoes-auth">
+                        <button type="submit" class="btn-primario-auth">
+                            <i class="fa-solid fa-user-plus"></i> ADICIONAR ADM
+                        </button>
+                        <a href="../adm.html" class="btn-cancelar-auth">CANCELAR</a>
+                    </div>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="login-footer">
+        
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,408 @@
+:root {
+    --cor-principal: #F6F2EA;
+    --cor-fundo: #FFFFFF;
+    --cor-header: #EAE3D5;
+    --cor-texto-principal: #464554;
+    --cor-titulo-principal: #000000;
+    --cor-secundaria: #4338CA;
+    --cor-fundo-icone: #DEE8FF;
+    --cor-cofirmacao: #006A61;
+    --cor-fundo-css: #89f5e780;
+    --cor-fundo-responsivo: #FFDCC3;
+    --cor-icone-responsivo: #5C2F00;
+    --borda-painel: #9BF6EE;
+    --superficie-escura: rgba(9, 12, 18, 0.92);
+    --superficie-campo: rgba(20, 26, 38, 0.95);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-principal);
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.2s ease;
+}
+
+/* Header */
+header {
+    background-color: var(--cor-header);
+    min-height: 9vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo-area h1 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--cor-titulo-principal);
+    line-height: 1;
+}
+
+.logo-area p {
+    font-size: 0.75rem;
+    color: var(--cor-texto-principal);
+    margin-top: 2px;
+}
+
+.destaque {
+    color: var(--cor-secundaria);
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header ul li a {
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+header ul li a:hover {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+.acoes-usuario {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.acoes-usuario a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.acoes-usuario a i {
+    color: var(--cor-secundaria);
+    font-size: 1.2rem;
+}
+
+.acoes-usuario a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Estrutura Geral */
+.pagina-auth {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Área Central */
+.auth-hero {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 40px 4%;
+    background-image:
+        linear-gradient(90deg, rgba(8, 11, 18, 0.12) 0%, rgba(8, 11, 18, 0.45) 55%, rgba(8, 11, 18, 0.78) 100%),
+        url("../../Img/Jovem\ Caminhando\ no\ Beco\ Chuvoso.png");
+    background-size: cover;
+    background-position: 18% top;
+    background-repeat: no-repeat;
+}
+
+/* Caixa Dividida */
+.auth-split-box {
+    width: 100%;
+    max-width: 900px;
+    min-height: 445px;
+    background-color: var(--superficie-escura);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid var(--borda-painel);
+    box-shadow: 0 0 28px rgba(155, 246, 238, 0.18), 0 24px 55px rgba(0, 0, 0, 0.68);
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    color: var(--cor-fundo);
+}
+
+/* Coluna Esquerda da Caixa */
+.auth-side-panel {
+    border-right: 1px solid rgba(155, 246, 238, 0.55);
+    padding: 42px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.badge-adm-lateral {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    background-color: rgba(155, 246, 238, 0.14);
+    border: 1px solid rgba(155, 246, 238, 0.4);
+    color: var(--borda-painel);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.auth-side-panel h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--borda-painel);
+    letter-spacing: 0.5px;
+}
+
+.auth-side-panel p {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.btn-outline-destaque {
+    margin-top: 8px;
+    padding: 13px 22px;
+    border: 1.5px solid var(--borda-painel);
+    color: var(--borda-painel);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    background: transparent;
+}
+
+.btn-outline-destaque:hover {
+    background-color: var(--borda-painel);
+    color: #090C12;
+}
+
+/* Coluna Direita da Caixa */
+.auth-form-panel {
+    min-height: 445px;
+    padding: 36px 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.auth-titulo-bloco {
+    margin-bottom: 18px;
+}
+
+.auth-titulo-bloco h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--cor-fundo);
+    line-height: 1.1;
+}
+
+.auth-titulo-bloco span {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--borda-painel);
+}
+
+/* Formulário */
+.form-auth {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.campo-adm {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-adm label {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.form-auth input,
+.form-auth select {
+    width: 100%;
+    padding: 13px 16px;
+    background-color: var(--superficie-campo);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 4px;
+    color: var(--cor-fundo);
+    font-size: 0.95rem;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-auth input::placeholder {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.form-auth input:focus,
+.form-auth select:focus {
+    border-color: var(--borda-painel);
+}
+
+.form-auth select option {
+    background-color: #090C12;
+    color: var(--cor-fundo);
+}
+
+/* Botões */
+.botoes-auth {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.btn-primario-auth {
+    background-color: var(--borda-painel);
+    color: #090C12;
+    border: none;
+    padding: 14px 16px;
+    border-radius: 4px;
+    font-size: 0.88rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: 0.2s ease;
+}
+
+.btn-primario-auth:hover {
+    filter: brightness(1.06);
+}
+
+.btn-cancelar-auth {
+    background-color: #B91C1C;
+    color: var(--cor-fundo);
+    border: none;
+    padding: 14px 16px;
+    border-radius: 4px;
+    font-size: 0.88rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.btn-cancelar-auth:hover {
+    filter: brightness(1.12);
+}
+
+/* Footer */
+.login-footer {
+    background-color: var(--cor-header);
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 18px 6%;
+    color: var(--cor-texto-principal);
+    font-size: 0.9rem;
+}
+
+.footer-login-conteudo {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header nav {
+        order: 3;
+        width: 100%;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+        padding-top: 10px;
+    }
+
+    header ul {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .auth-hero {
+        justify-content: center;
+        padding: 24px 16px;
+    }
+
+    .auth-split-box {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        min-height: auto;
+    }
+
+    .auth-side-panel {
+        border-right: none;
+        border-bottom: 1px solid rgba(155, 246, 238, 0.55);
+        padding: 28px 20px;
+    }
+
+    .auth-form-panel {
+        min-height: auto;
+        padding: 28px 20px;
+        gap: 16px;
+    }
+
+    .botoes-auth {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-login-conteudo {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
