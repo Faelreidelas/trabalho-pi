@@ -1,9 +1,11 @@
 let slideAtual = 0;
 const slides = document.querySelectorAll('.carrossel-slides .slide');
 const dots = document.querySelectorAll('.carrossel-indicadores .dot');
-let intervaloAutoPlay;
+let intervaloAutoPlay = null;
 
 function mostrarSlide(index) {
+    if (slides.length === 0) return;
+
     if (index >= slides.length) {
         slideAtual = 0;
     } else if (index < 0) {
@@ -12,11 +14,13 @@ function mostrarSlide(index) {
         slideAtual = index;
     }
 
-    slides.forEach(slide => slide.classList.remove('ativo'));
-    dots.forEach(dot => dot.classList.remove('ativo'));
+    slides.forEach((slide) => slide.classList.remove('ativo'));
+    dots.forEach((dot) => dot.classList.remove('ativo'));
 
     slides[slideAtual].classList.add('ativo');
-    dots[slideAtual].classList.add('ativo');
+    if (dots[slideAtual]) {
+        dots[slideAtual].classList.add('ativo');
+    }
 }
 
 function mudarSlide(direcao) {
@@ -30,15 +34,19 @@ function irParaSlide(index) {
 }
 
 function iniciarAutoPlay() {
+    if (slides.length === 0) return;
+
+    clearInterval(intervaloAutoPlay);
     intervaloAutoPlay = setInterval(() => {
         mostrarSlide(slideAtual + 1);
-    }, 4000); // Troca de imagem a cada 4 segundos
+    }, 4000);
 }
 
 function reiniciarAutoPlay() {
-    clearInterval(intervaloAutoPlay);
     iniciarAutoPlay();
 }
 
-// Inicia a troca automática ao carregar a página
-iniciarAutoPlay();
+document.addEventListener('DOMContentLoaded', () => {
+    mostrarSlide(slideAtual);
+    iniciarAutoPlay();
+});

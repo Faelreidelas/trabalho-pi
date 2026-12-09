@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="../../src/Cliente/Css_cliente/login.css">
+    <link rel="stylesheet" href="Css_cliente/login.css">
 </head>
 <body class="pagina-auth">
 
@@ -19,10 +19,8 @@
             <p>Moda Urbana e Estilo Streetwear</p>
         </div>
 
-    
-
         <div class="acoes-usuario">
-            <a href="../../../src/Pag/lancamentos.html"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
+            <a href="pag_cliente/carrinho.html"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
         </div>
     </header>
 
@@ -43,14 +41,13 @@
                 <form action="#" method="POST" class="form-auth">
                     <input type="text" name="nome" placeholder="Nome completo" required>
                     <input type="email" name="email" placeholder="E-mail" required>
-                    <input type="password" name="senha" placeholder="Senha" required>
-                    <input type="password" name="confirmar_senha" placeholder="Confirmar senha" required>
+                    <input type="password" name="senha" placeholder="Senha" minlength="8" required>
+                    <input type="password" name="confirmar_senha" placeholder="Confirmar senha" minlength="8" required>
 
                     <div class="botoes-auth">
                         <button type="submit" class="btn-primario-auth">CRIAR CONTA</button>
                         <a href="login_cliente.html" class="btn-cancelar-auth">CANCELAR</a>
                     </div>
-
                 </form>
             </div>
         </section>
@@ -59,10 +56,10 @@
     <footer class="login-footer">
         <div class="footer-login-conteudo">
             <p>&copy; 2026 Street Pulse. Todos os direitos reservados.</p>
-            <p>lukascarneirotavares20@gmail.com | (61) 9 9284-6666</p>
+            <p>Atendimento Street Pulse | Seg a Sex, das 9h às 18h</p>
         </div>
     </footer>
 
-    <script src="../Javascript/login_cliente.js"></script>
+    <script src="../Javascript/login_cliente.js" defer></script>
 </body>
 </html>

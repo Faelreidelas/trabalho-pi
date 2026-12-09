@@ -1,4 +1,4 @@
-:root{
+:root {
     --cor-principal: #F6F2EA;
     --cor-fundo: #FFFFFF;
     --cor-header: #EAE3D5;
@@ -6,13 +6,13 @@
     --cor-titulo-principal: #000000;
     --cor-secundaria: #4338CA;
     --cor-fundo-icone: #DEE8FF;
-    --cor-cofirmacao: #006A61;
+    --cor-confirmacao: #006A61;
     --cor-fundo-css: #89f5e780;
     --cor-fundo-responsivo: #FFDCC3;
     --cor-icone-responsivo: #5C2F00;
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -25,7 +25,7 @@ html {
     scroll-behavior: smooth;
 }
 
-body{
+body {
     background-color: var(--cor-principal);
     color: var(--cor-texto-principal);
     max-width: 100%;
@@ -39,18 +39,18 @@ a {
 }
 
 /* Header */
-header{
-   background-color: var(--cor-header);
-   min-height: 9vh;
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   padding: 12px 6%;
-   position: fixed;
-   top: 0;
-   width: 100%;
-   z-index: 1000;
-   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+header {
+    background-color: var(--cor-header);
+    min-height: 9vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
 .logo-area h1 {
@@ -71,7 +71,7 @@ header{
     color: var(--cor-secundaria);
 }
 
-header ul{
+header ul {
     display: flex;
     list-style: none;
     gap: 30px;
@@ -82,7 +82,7 @@ header ul li a {
     font-size: 1.05rem;
 }
 
-header ul li a:hover{
+header ul li a:hover {
     color: var(--cor-secundaria);
     font-weight: 700;
 }
@@ -215,8 +215,9 @@ main {
 
 .grid-produtos {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 32px;
+    column-gap: 16px;
 }
 
 .card-produto {
@@ -227,10 +228,15 @@ main {
     display: flex;
     flex-direction: column;
     transition: transform 0.2s ease;
+    margin-top: 32px;
 }
 
 .card-produto:hover {
     transform: translateY(-5px);
+}
+
+.card {
+    margin-bottom: 32px;
 }
 
 .img-container {
@@ -244,6 +250,13 @@ main {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+#tamanho {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
 }
 
 .tag-produto {
@@ -263,7 +276,7 @@ main {
 
 .tag-verde {
     background-color: var(--cor-fundo-css);
-    color: var(--cor-cofirmacao);
+    color: var(--cor-confirmacao);
 }
 
 .tag-laranja {
@@ -323,6 +336,91 @@ main {
 .btn-comprar:hover {
     background-color: var(--cor-secundaria);
     color: var(--cor-fundo);
+}
+
+/* Carrossel */
+.carrossel-container {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.carrossel-slides {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+    pointer-events: none;
+}
+
+.slide.ativo {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.carrossel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    border: none;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+    z-index: 10;
+}
+
+.carrossel-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carrossel-btn.prev {
+    left: 15px;
+}
+
+.carrossel-btn.next {
+    right: 15px;
+}
+
+.carrossel-indicadores {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.dot.ativo,
+.dot:hover {
+    background-color: #fff;
+    transform: scale(1.2);
 }
 
 /* Newsletter */
@@ -445,6 +543,12 @@ footer {
 }
 
 /* Responsividade */
+@media (max-width: 1100px) {
+    .grid-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 900px) {
     header {
         flex-wrap: wrap;
@@ -455,7 +559,7 @@ footer {
     header nav {
         order: 3;
         width: 100%;
-        border-top: 1px solid rgba(0,0,0,0.1);
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
         padding-top: 10px;
     }
 
@@ -478,112 +582,9 @@ footer {
         flex-direction: column;
     }
 }
-.carrossel-container {
-    position: relative;
-    width: 110%;
-    margin-top: 300%;
-    height: 120%;
-    max-width: 4000px; /* Ajuste conforme a largura do seu layout */
-    margin: 0 auto;
-    overflow: hidden;
-    border-radius: 12px;
+
+@media (max-width: 600px) {
+    .grid-produtos {
+        grid-template-columns: 1fr;
+    }
 }
-
-.carrossel-slides {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 9; /* Mantém a proporção exata das suas imagens */
-}
-
-.slide {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity 0.6s ease-in-out;
-    pointer-events: none;
-}
-
-.slide.ativo {
-    opacity: 1;
-    pointer-events: auto;
-}
-
-/* Botões laterais */
-.carrossel-btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background-color: rgba(0, 0, 0, 0.45);
-    color: #fff;
-    border: none;
-    padding: 12px 16px;
-    cursor: pointer;
-    font-size: 20px;
-    border-radius: 50%;
-    transition: background-color 0.3s;
-    z-index: 10;
-}
-
-.carrossel-btn:hover {
-    background-color: rgba(0, 0, 0, 0.8);
-}
-
-.carrossel-btn.prev {
-    left: 15px;
-}
-
-.carrossel-btn.next {
-    right: 15px;
-}
-
-/* Indicadores inferiores */
-.carrossel-indicadores {
-    position: absolute;
-    bottom: 15px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    gap: 8px;
-    z-index: 10;
-}
-
-.dot {
-    width: 10px;
-    height: 10px;
-    background-color: rgba(255, 255, 255, 0.5);
-    border-radius: 50%;
-    cursor: pointer;
-    transition: background-color 0.3s, transform 0.3s;
-}
-
-.dot.ativo,
-.dot:hover {
-    background-color: #fff;
-    transform: scale(1.2);
-}
-
-.grid-produtos {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    row-gap: 32px;    /* espaço vertical entre a 1ª e a 2ª linha */
-    column-gap: 16px; /* espaço horizontal entre os cards */
-  }
-
-  .card {
-    margin-bottom: 32px;
-  }
-
-  .card-produto {
-    margin-top: 32px;
-  }
-
-  #tamanho {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top center; /* prioriza o topo (cabide) e o centro da calça */
-  }

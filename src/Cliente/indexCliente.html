@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../Css/style.Css">
+    <script src="../Javascript/carrocel.js" defer></script>
+    <script src="../Javascript/carrinho.js" defer></script>
+    <title>Street Pulse - Loja Virtual</title>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>Street<span class="destaque">.</span>Pulse</h1>
+            <p>Moda Urbana e Estilo Streetwear</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="indexCliente.html">Início</a></li>
+                <li><a href="pag_cliente/lancamentos.html">Lançamentos</a></li>
+                <li><a href="pag_cliente/Masculino.html">Masculino</a></li>
+                <li><a href="pag_cliente/feminino.html">Feminino</a></li>
+                <li><a href="pag_cliente/acessorio.html">Acessórios</a></li>
+            </ul>
+        </nav>
+
+        <div class="acoes-usuario">
+            <a href="pag_cliente/carrinho.html" id="carrinho"><i class="fa-solid fa-cart-flatbed-suitcase"></i> Carrinho (<span data-contagem-carrinho>0</span>)</a>
+            <a href="pag_cliente/perfil.html" id="login"><i class="fa-solid fa-circle-user"></i> Perfil</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero / Início -->
+        <section class="inicio" id="inicio">
+            <div class="inicio-texto">
+                <span class="badge-destaque">Drop Exclusivo</span>
+                <h2>Roupas em Promoção <span class="destaque">2026</span></h2>
+                <p>A autenticidade das ruas agora no seu guarda-roupa. Frete grátis para todo o Brasil nas compras acima de <strong>R$ 250,00</strong>.</p>
+                <a href="#lancamentos" class="btn-principal">Ver Coleção</a>
+            </div>
+            <div class="inicio-imagem carrossel-container">
+                <div class="carrossel-slides">
+                    <img src="../Img/img_inicio/roupa_modelo_1.jpg" alt="Coleção Streetwear 2026" class="slide ativo">
+                    <img src="../Img/img_inicio/modelo_mulher_1.jpg" alt="Look Casual Boho com Jaqueta Jeans" class="slide">
+                    <img src="../Img/img_inicio/roupa_modelo_2.jpg" alt="Moda Praia e Verão" class="slide">
+                    <img src="../Img/img_inicio/modelo_mulher_2.jpg" alt="Look Urbano Outono Inverno" class="slide">
+                    <img src="../Img/img_inicio/roupa_modelo_3.jpg" alt="Alfaiataria Casual" class="slide">
+                    <img src="../Img/img_inicio/modelo_mulher_3.jpg" alt="Street Style Urbano" class="slide">
+                    <img src="../Img/img_inicio/roupa_modelo_4.jpg" alt="Look Casual Dia a Dia" class="slide">
+                    <img src="../Img/img_inicio/modelo_mulher_4.jpg" alt="Coleção Estúdio Boho Chic" class="slide">
+                </div>
+
+                <!-- Botões de navegação -->
+                <button type="button" class="carrossel-btn prev" onclick="mudarSlide(-1)" aria-label="Anterior">&#10094;</button>
+                <button type="button" class="carrossel-btn next" onclick="mudarSlide(1)" aria-label="Próximo">&#10095;</button>
+
+                <!-- Indicadores (bolinhas) -->
+                <div class="carrossel-indicadores">
+                    <span class="dot ativo" onclick="irParaSlide(0)"></span>
+                    <span class="dot" onclick="irParaSlide(1)"></span>
+                    <span class="dot" onclick="irParaSlide(2)"></span>
+                    <span class="dot" onclick="irParaSlide(3)"></span>
+                    <span class="dot" onclick="irParaSlide(4)"></span>
+                    <span class="dot" onclick="irParaSlide(5)"></span>
+                    <span class="dot" onclick="irParaSlide(6)"></span>
+                    <span class="dot" onclick="irParaSlide(7)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Lançamentos / Grid de Produtos -->
+        <section class="lancamentos" id="lancamentos">
+            <div class="titulo-secao">
+                <span>Catálogo</span>
+                <h2>Promoção da Semana</h2>
+                <p>Peças limitadas com modelagem exclusiva e tecido premium.</p>
+            </div>
+
+            <!-- conjunto 1 -->
+            <div class="grid-produtos">
+                <article class="card-produto" id="produto-1">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">1</span>
+                        <img src="../Img/img_inicio/Look Street Pulse com Camisa Xadrez.png" alt="Jaqueta Xadrez Street Pulse">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Jaqueta Xadrez Street Pulse</h3>
+                        <p>Modelagem urbana com caimento estruturado e estilo versátil.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 119,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-1" data-nome="Jaqueta Xadrez Street Pulse"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-2">
+                    <div class="img-container">
+                        <span class="tag-produto tag-verde">2</span>
+                        <img src="../Img/img_inicio/Calça cargo bege no cabide.png" alt="Calça cargo bege com bolsos laterais e detalhes pretos">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Calça Cargo Urban</h3>
+                        <p>Bolsos laterais utilitários e ajuste no tornozelo.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 229,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-2" data-nome="Calça Cargo Urban"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-3">
+                    <div class="img-container">
+                        <span class="tag-produto tag-laranja">3</span>
+                        <img src="../Img/img_inicio/Tênis de cano alto suspensos em cabide.png" alt="Tênis de cano alto Street Pulse">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Tênis Cano Alto Urban</h3>
+                        <p>Solado resistente e visual streetwear para o dia a dia.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 279,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-3" data-nome="Tênis Cano Alto Urban"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-4">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">4</span>
+                        <img src="../Img/img_inicio/Boné Street Pulse Verde Escuro.png" alt="Boné Street Pulse verde escuro">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Boné Street Pulse Verde Escuro</h3>
+                        <p>Ajuste traseiro em metal e logo bordado em alto relevo.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 89,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-4" data-nome="Boné Street Pulse Verde Escuro"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- conjunto 2 -->
+            <div class="grid-produtos">
+                <article class="card-produto" id="produto-5">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">1</span>
+                        <img src="../Img/img_inicio/Camisa Azul com Camiseta Branca.png" alt="Camisa azul sobre camiseta branca">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Camisa Azul Casual</h3>
+                        <p>Tecido leve e confortável para composições casuais.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 119,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-5" data-nome="Camisa Azul Casual"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-6">
+                    <div class="img-container">
+                        <span class="tag-produto tag-verde">2</span>
+                        <img src="../Img/img_inicio/Calça chino bege em cabide de madeira.png" alt="Calça chino bege em cabide de madeira">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Calça Chino Urban</h3>
+                        <p>Corte alinhado com conforto para uso diário.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 229,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-6" data-nome="Calça Chino Urban"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-7">
+                    <div class="img-container">
+                        <span class="tag-produto tag-laranja">3</span>
+                        <img src="../Img/img_inicio/Par de chinelos marrons Quiksilver em fundo branco.png" alt="Par de chinelos marrons Quiksilver">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Chinelo Quiksilver Marrom</h3>
+                        <p>Prático e confortável para momentos de lazer.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 279,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-7" data-nome="Chinelo Quiksilver Marrom"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-8">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">4</span>
+                        <img src="../Img/img_inicio/Toalha de praia azul com listras e folhas.png" alt="Toalha de praia azul com listras e folhas">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Toalha de Praia Azul Listrada</h3>
+                        <p>Estampa temática para praia, piscina e viagens.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 89,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-8" data-nome="Toalha de Praia Azul Listrada"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- conjunto 3 -->
+            <div class="grid-produtos">
+                <article class="card-produto" id="produto-9">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">1</span>
+                        <img src="../Img/img_inicio/Camisa Azul Marinho com Camiseta Branca.png" alt="Camisa azul-marinho sobre camiseta branca">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Camisa Azul-Marinho Casual</h3>
+                        <p>Estilo moderno com fácil combinação em looks urbanos.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 119,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-9" data-nome="Camisa Azul-Marinho Casual"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-10">
+                    <div class="img-container">
+                        <span class="tag-produto tag-verde">2</span>
+                        <img src="../Img/img_inicio/Calça cáqui em cabide de madeira.png" alt="Calça cáqui em cabide de madeira" id="tamanho">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Calça Chino Cáqui</h3>
+                        <p>Caimento equilibrado e acabamento para várias ocasiões.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 229,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-10" data-nome="Calça Chino Cáqui"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-11">
+                    <div class="img-container">
+                        <span class="tag-produto tag-laranja">3</span>
+                        <img src="../Img/img_inicio/Sapatos Marrons de Couro em Estúdio.png" alt="Sapatos marrons de couro">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Sapato Social Marrom</h3>
+                        <p>Acabamento clássico para composições mais formais.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 279,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-11" data-nome="Sapato Social Marrom"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" id="produto-12">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">4</span>
+                        <img src="../Img/img_inicio/Bolsa Tiracolo Marrom Polo em Couro.png" alt="Bolsa tiracolo marrom">
+                    </div>
+                    <div class="info-produto">
+                        <h3>Bolsa Tiracolo Marrom</h3>
+                        <p>Prática para carregar itens essenciais no dia a dia.</p>
+                        <div class="preco-acao">
+                            <span class="preco">R$ 89,90</span>
+                            <button type="button" class="btn-comprar" data-id="produto-12" data-nome="Bolsa Tiracolo Marrom"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Newsletter -->
+        <section id="newsletter" class="newsletter-card">
+            <div class="icone-news">
+                <i class="fa-regular fa-envelope-open"></i>
+            </div>
+            <h2>Fique por dentro dos Drops</h2>
+            <p>Cadastre seu e-mail para receber acesso antecipado às coleções limitadas e cupons exclusivos.</p>
+            <form action="#" method="post" class="form-news">
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                <button type="submit" class="btn-principal">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <section class="footer-col">
+                <h3>Street <span class="destaque">Pulse</span></h3>
+                <p>Conectando cultura, música e estilo urbano desde 2026.</p>
+                <p>Nomes dos integrantes:</p>
+                <p>Lukas Vieira, Amanda , Rafael Menezes</p>
+            </section>
+
+            <nav class="footer-col">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="pag_cliente/pag_footer_cliente/sobre.html">Sobre Nós</a></li>
+                    <li><a href="pag_cliente/pag_footer_cliente/trocas.html">Política de Trocas e Devoluções</a></li>
+                    <li><a href="pag_cliente/pag_footer_cliente/prazos.html">Prazos de Entrega</a></li>
+                    <li><a href="pag_cliente/pag_footer_cliente/contato.html">Fale Conosco</a></li>
+                </ul>
+            </nav>
+
+            <section class="footer-col">
+                <h4>Atendimento</h4>
+                <p><i class="fa-regular fa-envelope"></i> lukascarneirotavares20@gmail.com</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (61) 9 9284-6666</p>
+                <p><i class="fa-regular fa-clock"></i> Seg a Sex, das 9h às 18h</p>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Street Pulse. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

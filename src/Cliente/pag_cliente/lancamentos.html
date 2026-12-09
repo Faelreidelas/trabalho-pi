@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../Css/style.Css">
+    <script src="../../Javascript/carrinho.js" defer></script>
+    <title>Street Pulse - Lançamentos</title>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>Street<span class="destaque">.</span>Pulse</h1>
+            <p>Moda Urbana e Estilo Streetwear</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="../indexCliente.html">Início</a></li>
+                <li><a href="lancamentos.html">Lançamentos</a></li>
+                <li><a href="Masculino.html">Masculino</a></li>
+                <li><a href="feminino.html">Feminino</a></li>
+                <li><a href="acessorio.html">Acessórios</a></li>
+            </ul>
+        </nav>
+
+        <div class="acoes-usuario">
+            <a href="carrinho.html" id="carrinho"><i class="fa-solid fa-cart-flatbed-suitcase"></i> Carrinho (<span data-contagem-carrinho>0</span>)</a>
+            <a href="../login_cliente.html" id="login"><i class="fa-regular fa-circle-user"></i> Login</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Seção Hero / Lançamentos -->
+        <section class="inicio" id="inicio">
+            <div class="inicio-texto">
+                <span class="badge-destaque">Nova Coleção 2026</span>
+
+                <h2>Novos Lançamentos <span class="destaque">Streetwear</span></h2>
+
+                <p>
+                    O próximo nível do estilo urbano chegou.
+                    Descubra as novas peças da Street Pulse, com design exclusivo,
+                    personalidade e autenticidade para transformar seu visual.
+                </p>
+
+                <a href="#lancamentos" class="btn-principal">Explorar Coleção</a>
+            </div>
+
+            <div class="inicio-imagem">
+                <img src="../../Img/img_lancamentos/streetwear-feminino-.jpg" alt="Modelo apresentando a nova coleção Street Pulse 2026">
+            </div>
+        </section>
+
+        <!-- Seção Lançamentos / Grid de Produtos -->
+        <section class="lancamentos" id="lancamentos">
+
+            <div class="titulo-secao">
+                <span>Novidades</span>
+                <h2>Últimos Lançamentos</h2>
+                <p>Conheça as peças que acabaram de chegar à Street Pulse.</p>
+            </div>
+
+            <div class="grid-produtos">
+
+                <!-- Produto 1 -->
+                <article class="card-produto" id="lanc-1">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">Novo</span>
+
+                        <img src="../../Img/img_lancamentos/cropped-street.PNG" alt="Cropped Preto Street Pulse">
+                    </div>
+
+                    <div class="info-produto">
+                        <h3>Cropped Preto Pulse</h3>
+
+                        <p>
+                            Modelagem urbana, tecido confortável e visual moderno
+                            para composições streetwear.
+                        </p>
+
+                        <div class="preco-acao">
+                            <span class="preco">R$ 119,90</span>
+
+                            <button type="button" class="btn-comprar" data-id="lanc-1" data-nome="Cropped Preto Pulse">
+                                <i class="fa-solid fa-cart-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 2 -->
+                <article class="card-produto" id="lanc-2">
+                    <div class="img-container">
+                        <span class="tag-produto tag-verde">Lançamento</span>
+
+                        <img src="../../Img/img_lancamentos/camisa-oversized.PNG" alt="Camisa oversized Street Pulse">
+                    </div>
+
+                    <div class="info-produto">
+                        <h3>Camisa Oversized Urban</h3>
+
+                        <p>
+                            Caimento amplo e estilo despojado para destacar
+                            seu visual no dia a dia.
+                        </p>
+
+                        <div class="preco-acao">
+                            <span class="preco">R$ 229,90</span>
+
+                            <button type="button" class="btn-comprar" data-id="lanc-2" data-nome="Camisa Oversized Urban">
+                                <i class="fa-solid fa-cart-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 3 -->
+                <article class="card-produto" id="lanc-3">
+                    <div class="img-container">
+                        <span class="tag-produto tag-laranja">Nova Coleção</span>
+
+                        <img src="../../Img/img_lancamentos/hoodie-heavy.PNG" alt="Moletom Hoodie Heavy Street Pulse">
+                    </div>
+
+                    <div class="info-produto">
+                        <h3>Moletom Hoodie Heavy</h3>
+
+                        <p>
+                            Tecido encorpado, capuz duplo e acabamento exclusivo
+                            para completar seu visual.
+                        </p>
+
+                        <div class="preco-acao">
+                            <span class="preco">R$ 279,90</span>
+
+                            <button type="button" class="btn-comprar" data-id="lanc-3" data-nome="Moletom Hoodie Heavy">
+                                <i class="fa-solid fa-cart-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 4 -->
+                <article class="card-produto" id="lanc-4">
+                    <div class="img-container">
+                        <span class="tag-produto tag-azul">Exclusivo</span>
+
+                        <img src="../../Img/img_lancamentos/Boné Street Pulse Verde Escuro.png" alt="Boné Street Pulse verde escuro">
+                    </div>
+
+                    <div class="info-produto">
+                        <h3>Boné Dad Hat Logo</h3>
+
+                        <p>
+                            Acessório com logo bordado, acabamento premium
+                            e ajuste traseiro regulável.
+                        </p>
+
+                        <div class="preco-acao">
+                            <span class="preco">R$ 89,90</span>
+
+                            <button type="button" class="btn-comprar" data-id="lanc-4" data-nome="Boné Dad Hat Logo">
+                                <i class="fa-solid fa-cart-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Seção Newsletter -->
+        <section id="newsletter" class="newsletter-card">
+
+            <div class="icone-news">
+                <i class="fa-regular fa-envelope-open"></i>
+            </div>
+
+            <h2>Seja o primeiro a conhecer os Drops</h2>
+
+            <p>
+                Cadastre seu e-mail e receba em primeira mão
+                as novidades, coleções e lançamentos exclusivos da Street Pulse.
+            </p>
+
+            <form action="#" method="post" class="form-news">
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+                <button type="submit" class="btn-principal">
+                    Cadastrar
+                </button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <section class="footer-col">
+                <h3>Street <span class="destaque">Pulse</span></h3>
+                <p>Conectando cultura, música e estilo urbano desde 2026.</p>
+                <p>Nomes dos integrantes:</p>
+                <p>Lukas Vieira, Amanda , Rafael Menezes</p>
+            </section>
+
+            <nav class="footer-col">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="pag_footer_clliente/sobre.html">Sobre Nós</a></li>
+                    <li><a href="pag_footer_clliente/trocas.html">Política de Trocas e Devoluções</a></li>
+                    <li><a href="pag_footer_clliente/prazos.html">Prazos de Entrega</a></li>
+                    <li><a href="pag_footer_clliente/contato.html">Fale Conosco</a></li>
+                </ul>
+            </nav>
+
+            <section class="footer-col">
+                <h4>Atendimento</h4>
+                <p><i class="fa-regular fa-envelope"></i> atendimento@streetpulse.com.br</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (61) 9 9284-6666</p>
+                <p><i class="fa-regular fa-clock"></i> Seg a Sex, das 9h às 18h</p>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Street Pulse. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
