@@ -169,3 +169,19 @@ if (listaCarrinho) {
 const produtosSalvos = lerCarrinho();
 atualizarContagem(produtosSalvos);
 renderizarCarrinho(produtosSalvos);
+
+const botaoFinalizar = document.querySelector('.botao-finalizar');
+if (botaoFinalizar && !sessionStorage.getItem('streetPulseClienteLogado')) {
+    botaoFinalizar.disabled = true;
+
+    const avisoLogin = document.createElement('p');
+    avisoLogin.className = 'aviso-pagamento';
+    avisoLogin.append('Entre na sua conta para finalizar a compra. ');
+
+    const linkLogin = document.createElement('a');
+    linkLogin.href = '../Cliente/login_cliente.html';
+    linkLogin.textContent = 'Fazer login';
+    avisoLogin.append(linkLogin);
+
+    botaoFinalizar.insertAdjacentElement('afterend', avisoLogin);
+}
