@@ -29,7 +29,12 @@
                 return;
             }
 
-            clientes.push({ nome: dados.nome.trim(), email, senha: dados.senha });
+            clientes.push({
+                nome: dados.nome.trim(),
+                email,
+                senha: dados.senha,
+                dataCadastro: new Date().toISOString()
+            });
             localStorage.setItem("streetPulseClientes", JSON.stringify(clientes));
         } else if (!clientes.some((cliente) => cliente.email === email && cliente.senha === dados.senha)) {
             alert("E-mail ou senha inválidos. Confira se selecionou CLIENTE e use o mesmo endereço do cadastro.");

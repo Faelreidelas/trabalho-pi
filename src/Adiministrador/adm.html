@@ -88,7 +88,7 @@
             <section class="grid-kpis" aria-label="Indicadores da loja">
                 <article class="card-kpi kpi-roxo">
                     <span class="kpi-label">PESSOAS CADASTRADAS</span>
-                    <strong class="kpi-valor">0</strong>
+                    <strong class="kpi-valor" id="total-usuarios">0</strong>
                     <span class="kpi-sub">
                         <i class="fa-solid fa-users"></i> Usuários ativos
                     </span>
@@ -123,7 +123,7 @@
             <section class="card-tabela" id="usuarios" aria-label="Usuários cadastrados">
                 <div class="tabela-header">
                     <h3>Usuários Cadastrados</h3>
-                    <span class="badge-paginacao">0 registros encontrados</span>
+                    <span class="badge-paginacao" id="total-registros-usuarios">0 registros encontrados</span>
                 </div>
 
                 <div class="tabela-responsiva">
@@ -135,10 +135,10 @@
                                 <th>E-MAIL</th>
                                 <th>PERFIL</th>
                                 <th>DATA DE CADASTRO</th>
-                                <th>AÇÕES</th>
+                                <th>STATUS</th>
                             </tr>
                         </thead>
-                        <tbody>
+                        <tbody id="lista-usuarios">
                             <tr class="linha-vazia">
                                 <td colspan="6">
                                     <div class="estado-vazio">
@@ -187,5 +187,6 @@
         </main>
     </div>
 
+    <script src="../Javascript/usuarios_adm.js"></script>
 </body>
 </html>
